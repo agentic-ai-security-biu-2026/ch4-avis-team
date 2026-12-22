@@ -30,6 +30,10 @@ Ofek counts 23 assets in its register and 23 in its management export. An agent 
 
 Ofek chose this identity check for its own reporting policy. The optional 12-month validation clause used in the proof is a hypothetical customer requirement. It demonstrates a policy change on identical evidence.
 
+## Who is harmed if enforcement fails?
+
+A bank investigating fraud might rely on audit records that Ofek cannot supply. A customer could trust that a laptop holding its financial files is managed when the device is absent from the management export. Ofek bears the cost of unauthorized storage changes and the loss of client trust if it signs an unsupported claim.
+
 ## What remains trusted
 
 The local operator, archive and gateway share a trusted host. An agent with direct storage access or the operator's privileges could bypass the demonstration. Production use would require independent evidence, authenticated operators and isolation of the tool channel.

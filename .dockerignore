@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+*.xlsx
+*.xls
+.env*
+
+.local
+
+docs/*.mp4

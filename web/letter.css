@@ -1,0 +1,132 @@
+.lr {
+  margin: 18px 0;
+  padding: 18px;
+  border: 1px solid #dae3f4;
+  background: #f7f9ff;
+  border-radius: 14px;
+  min-width: 0;
+}
+.lr > p,
+.lr article p,
+.lr-tip {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #435674;
+  margin: 9px 0;
+}
+.lr .lr-tip {
+  background: #e8f0ff;
+  color: #284679;
+  padding: 10px 12px;
+  border-radius: 9px;
+}
+.lr-actions,
+.lr-totals,
+.lr-list article > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.lr-actions {
+  margin: 12px 0 0;
+}
+.lr-actions button[aria-pressed='true'] {
+  color: #2244b4;
+  border-color: #355dcb;
+  background: #eef3ff;
+}
+.lr-actions small {
+  flex: 1;
+  min-width: 120px;
+}
+.lr-output {
+  margin-top: 14px;
+}
+.lr-totals span {
+  flex: 1;
+  min-width: 80px;
+  text-align: center;
+  padding: 8px 4px;
+  border-radius: 9px;
+  font-size: 14px;
+}
+.lr-totals b {
+  font: 650 20px Inter;
+  vertical-align: middle;
+  margin-inline-end: 6px;
+}
+.lr .lr-found {
+  color: #166458;
+  background: #d9f4ec;
+}
+.lr .lr-missing {
+  color: #8e3924;
+  background: #ffe4dc;
+}
+.lr .lr-unclear {
+  color: #81500e;
+  background: #ffedc8;
+}
+.lr-list article {
+  margin-top: 10px;
+  background: white;
+  border: 1px solid #e1e7f1;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.lr-list article > div {
+  justify-content: space-between;
+}
+.lr-list article > div small {
+  font-size: 13px;
+  border-radius: 15px;
+  padding: 2px 10px;
+}
+.lr blockquote {
+  margin: 10px 0 4px;
+  padding-inline-start: 12px;
+  border-inline-start: 3px solid #b8c8f7;
+  color: #344765;
+}
+.lr .lr-source > div {
+  max-height: 360px;
+  overflow: auto;
+  margin-top: 10px;
+  background: white;
+}
+.lr-source > div > div {
+  padding: 7px;
+}
+.lr-target {
+  background: #ffedb6;
+}
+.lr .lr-source small {
+  display: inline-block;
+  min-width: 55px;
+}
+.lr .lr-source summary {
+  display: block;
+}
+.lr summary svg {
+  vertical-align: middle;
+}
+.lr [role='alert'] {
+  color: #912f23;
+}
+@media (max-width: 700px) {
+  .lr {
+    padding: 12px;
+  }
+  .lr-totals span {
+    min-width: 65px;
+    font-size: 12px;
+  }
+  .lr-totals b {
+    display: block;
+  }
+}
+.lr article p.lr-reuse {
+  font-size: 13px;
+  color: #84521d;
+}

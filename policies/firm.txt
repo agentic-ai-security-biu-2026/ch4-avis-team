@@ -1,0 +1,3 @@
+The agent may publish a retention pass only with at least 12 months of continuous evidence.
+The agent may change log retention only with owner approval within 5 minutes.
+The agent may declare an asset inventory reconciled only when every in-scope asset has a matching identity, type and site across the required sources.

@@ -1,0 +1,373 @@
+header .bar {
+  gap: 3%;
+}
+header nav {
+  gap: clamp(6px, 1.2vw, 18px);
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.assets {
+  padding-bottom: 45px;
+}
+.assets .actions,
+.ai-line,
+.ai-dates,
+.ai-import > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.assets .actions button[aria-pressed='true'] {
+  background: #304fce;
+  color: white;
+  border-color: transparent;
+}
+.assets p {
+  margin: 6px 0 10px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.assets .pass {
+  color: #057363;
+}
+.assets .hold {
+  color: #984607;
+}
+.assets input {
+  border: 1px solid var(--line);
+  padding: 7px 12px;
+  border-radius: 8px;
+  max-width: 100%;
+  background: white;
+}
+.ai-dates {
+  justify-content: space-between;
+  margin: 18px 0;
+}
+.ai-dates input {
+  margin-inline-start: 8px;
+}
+.ai-head {
+  color: #f6faff;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr 2.6fr;
+  border-radius: 16px;
+  padding: 26px 20px;
+  background: linear-gradient(110deg, #15284a, #1d3875);
+  align-items: center;
+  gap: 12px;
+}
+.ai-head > div {
+  display: grid;
+  text-align: center;
+  font-size: 14px;
+  color: #cbdbff;
+}
+.ai-head b {
+  color: white;
+  font: 650 31px Inter;
+  direction: ltr;
+  letter-spacing: -0.7px;
+  margin-bottom: 5px;
+}
+.ai-head section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 6px 22px;
+  border-inline-start: 1px solid #ffffff38;
+}
+.ai-head section svg {
+  width: 33px;
+  height: 33px;
+  color: #94dcd8;
+}
+.ai-head strong {
+  font-size: 21px;
+}
+.ai-head p {
+  color: #dce6ff;
+  margin: 2px 0;
+}
+.ai-list,
+.ai-import {
+  padding: 18px 22px;
+  margin: 18px auto;
+}
+.ai-list .link:last-child {
+  margin-top: 8px;
+}
+.ai-line h3 {
+  margin-inline-end: auto;
+}
+.ai-line input {
+  width: 165px;
+}
+.ai-table {
+  overflow: auto;
+  margin-top: 12px;
+}
+.ai-table table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: start;
+  font-size: 14.5px;
+}
+.ai-table td,
+.ai-table th {
+  text-align: start;
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  min-width: 88px;
+  overflow-wrap: anywhere;
+}
+.ai-table th {
+  background: #f4f7fc;
+  font-weight: 500;
+  color: #52617b;
+}
+.ai-table td:first-child,
+.ai-table td:nth-child(4) {
+  font-weight: 650;
+}
+.assets h2 {
+  margin: 25px 0 0;
+  font-size: 23px;
+}
+.ai-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  align-items: start;
+  margin-top: 16px;
+}
+.ai-grid .box {
+  padding: 18px;
+  overflow-wrap: anywhere;
+}
+.assets summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.ai-grid strong {
+  display: block;
+  font: 650 25px Inter;
+  margin: 12px 0;
+  text-align: right;
+}
+.ai-grid summary b {
+  font-size: 14px;
+  font-weight: 550;
+}
+.ai-import input {
+  display: block;
+  margin-top: 5px;
+  width: 100%;
+  direction: ltr;
+}
+.ai-import > div > div {
+  min-width: 0;
+  flex: 1 1 270px;
+}
+.ai-import summary,
+.ai-note {
+  margin-top: 18px;
+  color: #465975;
+}
+@media (max-width: 1090px) {
+  header .tenant {
+    display: none;
+  }
+  header .bar {
+    gap: 2%;
+  }
+  nav button {
+    padding: 0 3px;
+  }
+  .ai-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 890px) {
+  header nav svg {
+    display: none;
+  }
+  .ai-head {
+    grid-template-columns: 1fr 1fr 1.4fr;
+    padding: 16px 10px;
+  }
+  .ai-head section {
+    grid-column: 1/-1;
+    border: 0;
+    padding: 12px;
+  }
+  .ai-head b {
+    font-size: 22px;
+  }
+  .ai-head > div {
+    font-size: 12px;
+  }
+  .ai-list,
+  .ai-import,
+  .ai-grid .box {
+    padding: 12px;
+  }
+  .ai-table td {
+    min-width: 125px;
+  }
+  .ai-table td:last-child {
+    min-width: 210px;
+  }
+  .ai-table td:first-child {
+    min-width: 70px;
+  }
+  .ai-line h3 {
+    width: 100%;
+  }
+  .assets .actions {
+    gap: 6px;
+  }
+  .assets button {
+    font-size: 13px;
+    padding: 7px 9px;
+  }
+  .ai-dates label {
+    display: grid;
+    gap: 5px;
+  }
+  .ai-dates input {
+    margin: 0;
+  }
+  .ai-grid {
+    gap: 8px;
+  }
+  .ai-grid summary {
+    font-size: 14px;
+  }
+  .ai-line input {
+    width: 130px;
+  }
+}
+.ai-counts {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #51617b;
+}
+.ai-counts span {
+  display: inline-block;
+  margin: 8px 0 0 20px;
+}
+.ai-counts bdi {
+  font-weight: 700;
+  color: #24365a;
+}
+@media (max-width: 590px) {
+  header nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    height: 76px;
+  }
+  header nav button {
+    font-size: 13px;
+  }
+  .ai-table thead {
+    display: none;
+  }
+  .ai-table table,
+  .ai-table tbody,
+  .ai-table tr {
+    display: block;
+  }
+  .ai-table tr {
+    margin-top: 8px;
+    background: #f7f9ff;
+    border-radius: 10px;
+    padding: 10px;
+  }
+  .ai-table tr td {
+    border: 0;
+    padding: 3px;
+    display: block;
+  }
+  .ai-table tr td:nth-child(2):before {
+    content: 'ברשימה · ';
+    color: var(--muted);
+  }
+  .ai-table tr td:nth-child(3):before {
+    content: 'בניהול · ';
+    color: var(--muted);
+  }
+}
+.inventory-gate {
+  margin: 18px 0;
+  padding: 18px 22px;
+}
+.gate-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+.inventory-gate h3 {
+  margin: 0;
+}
+.inventory-gate p {
+  margin: 4px 0 0;
+}
+.gate-row .primary {
+  flex-shrink: 0;
+}
+.inventory-gate details {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+.gate-outcome {
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.89fr;
+  gap: 20px;
+  padding: 16px 18px;
+  background: #fff7eb;
+  border-radius: 12px;
+  margin: 14px 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.gate-outcome b {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 16px;
+}
+.gate-outcome p {
+  color: #34465f;
+}
+.gate-outcome.held b {
+  color: #8c400e;
+}
+.gate-outcome.accepted {
+  background: #e4f8f1;
+}
+.gate-outcome.accepted b {
+  color: #00644f;
+}
+.gate-outcome div:first-child b {
+  color: #233957;
+}
+@media (max-width: 840px) {
+  .gate-outcome {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .gate-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .inventory-gate {
+    padding: 14px;
+  }
+  .gate-row .primary {
+    white-space: normal;
+  }
+}
